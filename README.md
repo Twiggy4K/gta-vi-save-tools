@@ -1,23 +1,54 @@
-# GTA VI Save Editor — START HERE
+# GTA VI Story Workbench — START HERE
 
-## NEW: Story Workbench desktop preview
+## 1. Download the current desktop editor
 
 **[Download Story Workbench for Windows x64](https://github.com/Twiggy4K/gta-vi-save-tools/releases/tag/v0.11.0-desktop-preview.3)** — a separate, broader experimental editor with a native desktop window, Wallet, Arsenal, Stats, Progress, Player & world and advanced inspection.
 
 **[START HERE: Workbench instructions and screenshots](story-workbench/README.md)** · [Changelog](story-workbench/CHANGELOG.md) · [Tested features and limits](story-workbench/VALIDATION-WORKBENCH.md)
 
-Choose the **Windows-x64-GPL.zip** release asset, extract everything, then double-click **Start-Desktop.cmd**. Python is included; no Node.js installation is needed for Workbench. WebView2 is required. Supply your own decoded story-save ZIP. Export remains decoded: encoding, PS5 encryption, return verification and restoration are separate steps.
+Under **Assets**, download **GTA6-Story-Workbench-0.11.0-desktop-preview.3-Windows-x64-GPL.zip**. **Do not choose Source code, the checker, or the older 0.5.1 editor.** Right-click the ZIP → **Extract All** → open **Start-Desktop.cmd**. Close old editor windows first.
 
-This is an unofficial modified Save Garage edition, **GPL-3.0 with retained NOTICE**, not the independently written MIT editor below. Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage). No private saves, account identifiers or proprietary game inputs are included.
+Python is included; **no Node.js installation is needed for Workbench**. Microsoft WebView2 is required; Windows often already has it.
+
+## 2. Follow the current HOW-TO
+
+### [HOW TO USE STORY WORKBENCH — STEP-BY-STEP](story-workbench/README.md#start-here)
+
+**Back up → get your story save → decode → edit → encode/encrypt → verify → restore → save/reload.**
+
+Open your own decoded story-save ZIP and select the exact slot you intend to load. Review changes and export **edited-decoded-save.zip**. The export is still decoded: compatible game encoding and PS5-container encryption are separate steps. Decrypt a copy of the encrypted result and verify it against the intended export before restoring. Transfer the encrypted container, never the decoded SARC/ZIP. Keep the encrypted download paired with its verified return.
+
+Use separate **Original**, **Edited**, **Encrypted**, and **Verification** folders. Keep untouched backups. Workbench itself does not upload saves or restore console data. An external service used separately may require sign-in and receive your save/account metadata. Match the original account profile; only use **Swap Endian** if you have established that its bytes were reversed.
+
+## Features and tested results
+
+Wallet, Arsenal, Stats, Progress, Player & world, advanced statistics, save inspection, research names and supported cross-slot editing are available. Feature availability depends on the save. No owned-vehicle/garage generator or direct trophy editor is included.
+
+The project owner reports selected health, stamina and focus levels/values, weapons, and challenges including stunts, hoops and animals working on a post-story PS5 save. Other features and layouts remain experimental. Sixteen automated Workbench tests, a private frozen-account regression and packaged desktop startup checks passed.
+
+**Story account freeze:** money held under `bank_frozen` is separate from checking and remains read-only. An older ledger balance is not necessarily available checking money. Unknown layouts are labelled rather than guessed.
+
+[Current changelog](story-workbench/CHANGELOG.md) · [Validation and limits](story-workbench/VALIDATION-WORKBENCH.md) · [Frozen-account findings](story-workbench/docs/FROZEN-ACCOUNT-2026-11-28.md)
+
+## Need help?
+
+Send the version, exact error, selected slot, step that failed and balances shown in game. Do not post private saves, account IDs or keys publicly. **ASAV** needs another game-level decoding step; **wrong balances** may mean the wrong manual save/autosave; **unknown or disabled fields** should remain unchanged.
+
+This is an unofficial modified Save Garage edition, **GPL-3.0 with retained NOTICE**, not the independently written MIT editor below. Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage). No private saves, account identifiers or proprietary game inputs are included. See [license scope](LICENSE-SCOPE.md) and [credits](story-workbench/CREDITS.md).
 
 ![Story Workbench desktop](story-workbench/docs/images/desktop-home.png)
 
----
+## Older independent editor — legacy only
+
+**0.5.1 is not the current Workbench download.** Its separate money/stash workflow and strict return checker remain available below. The limits, testing counts and Node.js requirements in this collapsed section apply to that older tool, not Workbench.
+
+<details>
+<summary>Show legacy 0.5.1 download and instructions</summary>
 
 
 Edit supported **story-mode** cash, checking, Family Savings and bed stash values on your PC.
 
-## 1. Download the current editor
+### Legacy 0.5.1 download
 
 **[DOWNLOAD THE WINDOWS PORTABLE EDITOR](https://github.com/Twiggy4K/gta-vi-save-tools/releases/tag/v0.5.1-stash-preview.1)**
 
@@ -25,9 +56,9 @@ Under **Assets**, choose **GTA6-Decoded-Editor-0.5.1-stash-preview.1-Windows-x64
 
 **Close old editor windows.** The new window title says **0.5.1-stash-preview.1**, and it includes a **Bed stash** field. Older three-field editors can reject early-game saves.
 
-## 2. Follow the HOW-TO
+### Legacy HOW-TO
 
-# [HOW TO USE IT — STEP-BY-STEP GUIDE](docs/START-HERE.md)
+**[LEGACY 0.5.1 STEP-BY-STEP GUIDE](docs/START-HERE.md)**
 
 **Back up → get your story save → decrypt → edit → encrypt → verify → transfer → save/reload.**
 
@@ -67,3 +98,5 @@ A controlled PS5 bank-workflow test loaded the edits and preserved them after sa
 Source-only checkouts require Node.js 22+. Run the test command in [package.json](package.json). The read-only checker is separate from the editor. [Architecture](docs/ARCHITECTURE.md) · [advanced/historical workflow](docs/ADVANCED-WORKFLOW.md) · [legacy guide](docs/LEGACY-WORKFLOWS.md).
 
 MIT for our independently written source; forks welcome. [License](LICENSE) · [credits](CREDITS.md) · [third-party notices](THIRD-PARTY-NOTICES.md). No affiliation with game/platform publishers. No saves, credentials, game executables or private codec inputs are bundled.
+
+</details>
