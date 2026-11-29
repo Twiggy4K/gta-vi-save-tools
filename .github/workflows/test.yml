@@ -16,3 +16,14 @@ jobs:
         run: node scripts/check-repository.cjs
       - name: Run synthetic unit tests
         run: npm test
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Check Workbench JavaScript
+        run: node --check story-workbench/ui/app.js
+      - name: Workbench local import and export tests
+        run: python -m unittest discover -s story-workbench/tests -p test_workbench.py
+      - name: Workbench capacity tests
+        run: python -m unittest discover -s story-workbench/tests -p test_growth.py
+      - name: Workbench desktop authentication tests
+        run: python -m unittest discover -s story-workbench/tests -p test_desktop.py

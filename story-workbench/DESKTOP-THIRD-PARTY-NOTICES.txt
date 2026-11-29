@@ -1,0 +1,5 @@
+Microsoft WebView2 SDK 1.0.4370.26 — Microsoft Corporation, redistribution terms in desktop/WEBVIEW2-LICENSE.txt and WEBVIEW2-NOTICE.txt. Downloaded from NuGet's official Microsoft.Web.WebView2 package. WebView2 Evergreen Runtime is a separately installed Microsoft prerequisite.
+Manrope — Google Fonts distribution, OFL in ui/fonts/MANROPE-OFL.txt.
+Rajdhani — Google Fonts distribution, OFL in ui/fonts/RAJDHANI-OFL.txt.
+Python 3.13.7 embeddable runtime — Python Software Foundation, runtime/LICENSE.txt.
+Save Garage and prior contributors — GNU GPL v3 + additional NOTICE terms, retained root LICENSE/NOTICE/CREDITS.md.

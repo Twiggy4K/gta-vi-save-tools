@@ -1,0 +1,14 @@
+# Private sessions, original imports, exports, cookies and runtime keys are never committed or packaged.
+/private-workbench/
+/runtime/
+__pycache__/
+*.pyc
+*.log
+/data/
+/build_out/
+/dist/
+.venv/
+
+# Generated desktop binaries and vendor SDK libraries; source and licenses are tracked.
+/desktop/*.exe
+/desktop/*.dll

@@ -1,5 +1,20 @@
 # GTA VI Save Editor — START HERE
 
+## NEW: Story Workbench desktop preview
+
+**[Download Story Workbench for Windows x64](https://github.com/Twiggy4K/gta-vi-save-tools/releases/tag/v0.11.0-desktop-preview.3)** — a separate, broader experimental editor with a native desktop window, Wallet, Arsenal, Stats, Progress, Player & world and advanced inspection.
+
+**[START HERE: Workbench instructions and screenshots](story-workbench/README.md)** · [Changelog](story-workbench/CHANGELOG.md) · [Tested features and limits](story-workbench/VALIDATION-WORKBENCH.md)
+
+Choose the **Windows-x64-GPL.zip** release asset, extract everything, then double-click **Start-Desktop.cmd**. Python is included; no Node.js installation is needed for Workbench. WebView2 is required. Supply your own decoded story-save ZIP. Export remains decoded: encoding, PS5 encryption, return verification and restoration are separate steps.
+
+This is an unofficial modified Save Garage edition, **GPL-3.0 with retained NOTICE**, not the independently written MIT editor below. Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage). No private saves, account identifiers or proprietary game inputs are included.
+
+![Story Workbench desktop](story-workbench/docs/images/desktop-home.png)
+
+---
+
+
 Edit supported **story-mode** cash, checking, Family Savings and bed stash values on your PC.
 
 ## 1. Download the current editor

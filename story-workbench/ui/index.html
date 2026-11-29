@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#15111d">
+  <meta name="referrer" content="no-referrer">
+  <title>GTA VI Story Workbench · Experimental local edition</title>
+  <link rel="icon" href="art/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="workbench.css"><link rel="stylesheet" href="desktop.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-row">
+      <a class="brand" href="./" aria-label="Story Workbench home">
+        <span class="brand-glyph" aria-hidden="true">SW<span>LOCAL STUDIO</span></span>
+        <span><span class="brand-name">STORY<br>WORKBENCH<span class="brand-dot">.</span></span><span class="brand-sub">BUILD YOUR OWN STORY</span></span>
+      </a>
+      <div class="masthead-side">
+        <div class="status" id="status" aria-live="polite"></div>
+        <label class="lang" data-no-i18n><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><select id="lang" aria-label="Language"></select></label>
+      </div>
+    </div>
+    <span class="rail-label">YOUR WORKSPACE</span><nav class="steps-nav" id="route" aria-label="Steps"></nav>
+    <div class="rail-bottom"><span class="live-dot"></span> ON YOUR PC<span class="rail-small">Originals stay untouched.<br>Every edit gets a new copy.</span><a href="how-to.html">Start here / How to use</a></div>
+  </header>
+  <div class="topline"><span>GTA VI <b>/</b> STORY MODE TOOLKIT</span><span class="build-tag">PRIVATE WORKSPACE <i></i></span></div>
+  <main id="main" tabindex="-1"></main>
+  <div class="pending" id="pending" hidden></div>
+  <div class="passed" id="passed" hidden role="status" aria-live="assertive"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer class="foot">
+    <div class="legal"><span>Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage).</span><details><summary>About this edition &amp; open-source credits</summary><p>A modified version of Save Garage, not the official app. NotHGM does not make, check or support this edition. The editing engine retains its upstream credits and GNU GPL v3 + NOTICE terms. Our interface is customized for this local workbench. No console or online service is contacted.</p><a href="https://github.com/NotHGM/save-garage" target="_blank" rel="noopener">Upstream source and official releases</a><p>No warranty. Experimental features need their own gameplay testing.</p></details></div>
+    <span class="foot-actions"><span id="version"></span><button class="link" id="quit" type="button" hidden>Stop local server</button></span>
+    <div class="update" id="update" role="group" aria-label="Updates" hidden><span class="upd-status" id="update-status" role="status"></span><span class="upd-actions" id="update-actions"></span></div>
+  </footer>
+  <noscript>Story Workbench needs JavaScript.</noscript>
+</body>
+</html>
